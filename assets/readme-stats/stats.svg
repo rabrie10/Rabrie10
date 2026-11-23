@@ -29,24 +29,24 @@
   <g transform="translate(25, 165)">
     <text y="20" fill="#f8d847" font-family="Arial, sans-serif" font-size="14">🧑‍💻</text>
     <text x="25" y="20" fill="#ffffff" font-family="Arial, sans-serif" font-size="14">Commits (last year):</text>
-    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">264</text>
+    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">223</text>
   </g>
 
   <g transform="translate(25, 200)">
     <text y="20" fill="#f8d847" font-family="Arial, sans-serif" font-size="14">🔀</text>
     <text x="25" y="20" fill="#ffffff" font-family="Arial, sans-serif" font-size="14">Pull Requests:</text>
-    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">22</text>
+    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">21</text>
   </g>
 
   <g transform="translate(25, 235)">
     <text y="20" fill="#f8d847" font-family="Arial, sans-serif" font-size="14">❗</text>
     <text x="25" y="20" fill="#ffffff" font-family="Arial, sans-serif" font-size="14">Issues Opened:</text>
-    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">228</text>
+    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">202</text>
   </g>
 
   <g transform="translate(25, 270)">
     <text y="20" fill="#f8d847" font-family="Arial, sans-serif" font-size="14">📝</text>
     <text x="25" y="20" fill="#ffffff" font-family="Arial, sans-serif" font-size="14">PR Reviews:</text>
-    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">17</text>
+    <text x="200" y="20" fill="#a9fef7" font-family="Arial, sans-serif" font-size="14" font-weight="bold">16</text>
   </g>
 </svg>
